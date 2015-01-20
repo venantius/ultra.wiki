@@ -2,7 +2,7 @@ Hooray for superior test output! Sometimes with diffs!
 
 ### Screenshots
 *Plain ol' tests:*
-![https://github.com/venantius/ultra/blob/gh-pages/images/wiki/test-tests.png](https://github.com/venantius/ultra/blob/gh-pages/images/wiki/test-tests.png)
+![Tests!](https://github.com/venantius/ultra/blob/gh-pages/images/wiki/test-tests.png)
 
 *Comparing objects of different instance types:*
 ![](https://github.com/venantius/ultra/blob/gh-pages/images/wiki/test-instances.png)
