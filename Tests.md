@@ -1,4 +1,4 @@
-Ultra offers superior test output, often with detailed diffs!
+Superior test output, often with detailed diffs!
 
 ### Screenshots
 *Plain ol' tests:*
