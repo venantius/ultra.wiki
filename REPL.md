@@ -1,1 +1,3 @@
-REPL content goes here.
+Ultra provides a pretty-printed, colorized REPL, e.g.:
+
+![](https://camo.githubusercontent.com/f8f5fffd8f159d6802aa5c6881ad5be313f96c65/68747470733a2f2f76656e616e746975732e6769746875622e696f2f756c7472612f696d616765732f636f6c6f72697a65642d7265706c2e706e67)
