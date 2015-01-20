@@ -1,4 +1,4 @@
-Hooray for superior test output! Sometimes it even comes with diffs!
+Hooray for superior test output! Sometimes with diffs!
 
 ### Screenshots
 *Plain ol' tests:*
