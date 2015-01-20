@@ -1,1 +1,3 @@
-Stacktraces go here.
+Ultra provides pretty-printed stack traces that look like the following:
+
+![](https://camo.githubusercontent.com/c7aa908e62bbcebfba552b9137fefcaf4fa9cfc3/68747470733a2f2f76656e616e746975732e6769746875622e696f2f756c7472612f696d616765732f636f6c6f72697a65642d746573742d737461636b74726163652e706e67)
