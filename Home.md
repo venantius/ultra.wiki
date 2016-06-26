@@ -6,4 +6,6 @@ It works best in a traditional terminal with ANSI escape codes.
 * [Colorized [n]REPL middleware](https://github.com/venantius/ultra/wiki/REPL)
 * [Superior test output](https://github.com/venantius/ultra/wiki/Tests)
 * [Better stacktraces](https://github.com/venantius/ultra/wiki/Stacktraces)
+
+### Deprecated Features
 * [Java object introspection and reflection](https://github.com/venantius/ultra/wiki/Java)
